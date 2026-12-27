@@ -1,7 +1,7 @@
-Optimizer,Learning rate,Batch size,Updates,Train time (s),Epochs to 97% val acc,Updates to 97% val acc,Final train loss,Final val loss,Lowest val loss,Val macro F1,"Stability (std of val loss, last 10 epochs)"
-Batch GD,0.1,1858,30,0.713,not reached,-,1.3633,1.363,1.363,0.4046,0.0024
-SGD,0.1,1,55740,24.2732,2,3716,0.0007,0.0636,0.0579,0.99,0.0014
-Mini-Batch GD,0.1,32,1770,1.2337,8,472,0.087,0.0965,0.0965,0.9825,0.0112
-Momentum,0.1,32,1770,1.8443,2,118,0.0042,0.0617,0.0548,0.99,0.0051
-RMSProp,0.001,32,1770,1.7278,1,59,0.0011,0.0786,0.0591,0.99,0.0039
-Adam,0.001,32,1770,2.3198,2,118,0.003,0.0612,0.0609,0.9901,0.0002
+Optimizer,Learning rate,Batch size,Updates,Train time (s),Epochs to 90% val acc,Updates to 90% val acc,Final train loss,Final val loss,Lowest val loss,Val macro F1,"Stability (std of val loss, last 10 epochs)"
+Batch GD,0.1,9553,20,4.5869,not reached,-,1.7861,1.7864,1.7864,0.1017,0.0008
+SGD,0.01,1,191060,195.3013,2,19106,0.0534,0.3306,0.2753,0.9035,0.0168
+Mini-Batch GD,0.1,64,3000,4.1736,10,1500,0.2687,0.3343,0.3343,0.9104,0.0419
+Momentum,0.01,64,3000,7.6356,9,1350,0.2671,0.3306,0.3306,0.9183,0.0436
+RMSProp,0.001,64,3000,10.2051,1,150,0.0541,0.3221,0.2485,0.9137,0.0194
+Adam,0.001,64,3000,8.5367,1,150,0.0174,0.3464,0.2623,0.9057,0.0208

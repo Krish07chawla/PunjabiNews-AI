@@ -1,5 +1,5 @@
-split,Business,Entertainment,Sports,Politics,All
-train,456,478,462,462,1858
-val,98,102,99,99,398
-test,98,103,99,99,399
-All,652,683,660,660,2655
+split,Business,Entertainment,Sports,Politics,Agriculture,Education,All
+train,823,835,837,840,840,840,5015
+val,177,181,180,180,180,180,1078
+test,200,184,183,180,180,180,1107
+unseen,54,86,85,85,57,81,448

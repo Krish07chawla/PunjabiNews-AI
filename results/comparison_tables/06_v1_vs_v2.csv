@@ -1,0 +1,49 @@
+Benchmark,Input,Texts,Model,Version 1,Version 2,Change
+Version 1 test set,article,399,KNN,0.9549,0.9298,-0.0251
+Version 1 test set,article,399,Decision Tree,0.8897,0.8747,-0.015
+Version 1 test set,article,399,Random Forest,0.9499,0.9449,-0.005
+Version 1 test set,article,399,Naive Bayes,0.9649,0.9398,-0.0251
+Version 1 test set,article,399,Logistic Regression,0.9649,0.9499,-0.015
+Version 1 test set,article,399,Linear SVM,0.9699,0.9474,-0.0226
+Version 1 test set,article,399,DNN - Best configuration,0.9699,0.9424,-0.0276
+Version 1 test set,article,399,Punjabi BERT,,0.9574,
+Version 1 test set,headline,294,KNN,0.8673,0.8299,-0.0374
+Version 1 test set,headline,294,Decision Tree,0.4388,0.6599,0.2211
+Version 1 test set,headline,294,Random Forest,0.4116,0.8095,0.398
+Version 1 test set,headline,294,Naive Bayes,0.8776,0.8605,-0.017
+Version 1 test set,headline,294,Logistic Regression,0.7993,0.8469,0.0476
+Version 1 test set,headline,294,Linear SVM,0.8197,0.8435,0.0238
+Version 1 test set,headline,294,DNN - Best configuration,0.7789,0.8401,0.0612
+Version 1 test set,headline,294,Punjabi BERT,,0.915,
+New test texts,article,348,KNN,0.9224,0.9195,-0.0029
+New test texts,article,348,Decision Tree,0.7759,0.8103,0.0345
+New test texts,article,348,Random Forest,0.9282,0.9195,-0.0086
+New test texts,article,348,Naive Bayes,0.9368,0.9425,0.0057
+New test texts,article,348,Logistic Regression,0.9397,0.9483,0.0086
+New test texts,article,348,Linear SVM,0.9253,0.9368,0.0115
+New test texts,article,348,DNN - Best configuration,0.9339,0.9483,0.0144
+New test texts,article,348,Punjabi BERT,,0.9397,
+New test texts,headline,348,KNN,0.8305,0.8534,0.023
+New test texts,headline,348,Decision Tree,0.4914,0.7241,0.2328
+New test texts,headline,348,Random Forest,0.4454,0.8362,0.3908
+New test texts,headline,348,Naive Bayes,0.8161,0.8506,0.0345
+New test texts,headline,348,Logistic Regression,0.7672,0.8621,0.0948
+New test texts,headline,348,Linear SVM,0.7874,0.8592,0.0718
+New test texts,headline,348,DNN - Best configuration,0.7874,0.8678,0.0805
+New test texts,headline,348,Punjabi BERT,,0.9052,
+Unseen publishers,article,310,KNN,0.9903,0.9581,-0.0323
+Unseen publishers,article,310,Decision Tree,0.8419,0.8387,-0.0032
+Unseen publishers,article,310,Random Forest,0.9806,0.9452,-0.0355
+Unseen publishers,article,310,Naive Bayes,0.9871,0.9484,-0.0387
+Unseen publishers,article,310,Logistic Regression,0.9677,0.9419,-0.0258
+Unseen publishers,article,310,Linear SVM,0.971,0.9387,-0.0323
+Unseen publishers,article,310,DNN - Best configuration,0.971,0.9581,-0.0129
+Unseen publishers,article,310,Punjabi BERT,,0.9484,
+Unseen publishers,headline,310,KNN,0.9226,0.9065,-0.0161
+Unseen publishers,headline,310,Decision Tree,0.3742,0.7032,0.329
+Unseen publishers,headline,310,Random Forest,0.4903,0.8903,0.4
+Unseen publishers,headline,310,Naive Bayes,0.9258,0.9387,0.0129
+Unseen publishers,headline,310,Logistic Regression,0.8258,0.8903,0.0645
+Unseen publishers,headline,310,Linear SVM,0.8323,0.8903,0.0581
+Unseen publishers,headline,310,DNN - Best configuration,0.8032,0.8935,0.0903
+Unseen publishers,headline,310,Punjabi BERT,,0.9065,

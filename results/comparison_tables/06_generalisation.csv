@@ -1,0 +1,15 @@
+Model,Test articles,Unseen-publisher articles,Test headlines,Unseen-publisher headlines,2026 headlines (accuracy)
+KNN,0.9374,0.9016,0.8681,0.8647,0.92
+Decision Tree,0.8497,0.8291,0.7336,0.6673,0.8
+Random Forest,0.9276,0.9014,0.8503,0.8482,0.92
+Naive Bayes,0.926,0.8927,0.8695,0.8835,0.9
+Logistic Regression,0.9383,0.9101,0.8669,0.8414,0.9
+Linear SVM,0.9411,0.9056,0.8677,0.8438,0.92
+DNN - Batch GD,0.1014,0.1558,0.103,0.1362,0.14
+DNN - SGD,0.9347,0.8985,0.8533,0.774,0.96
+DNN - Mini-Batch GD,0.9365,0.9181,0.844,0.8422,0.98
+DNN - Momentum,0.9374,0.9249,0.8529,0.8558,0.98
+DNN - RMSProp,0.9411,0.9084,0.8714,0.8196,0.96
+DNN - Adam,0.932,0.898,0.8626,0.7964,0.96
+DNN - Best configuration,0.9407,0.9169,0.8735,0.8464,0.96
+Punjabi BERT,0.9561,0.9281,0.9207,0.875,1.0

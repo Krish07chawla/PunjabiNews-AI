@@ -1,0 +1,4 @@
+Test,Result
+Pairs with similarity above 0.5 in different splits,0.0
+Headlines shared by two splits,0.0
+Macro F1 when guessing from the publisher only,0.235

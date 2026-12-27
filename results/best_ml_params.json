@@ -1,31 +1,29 @@
 {
   "KNN": {
-    "clf__n_neighbors": 15,
-    "clf__weights": "uniform",
-    "select__k": 2000
+    "clf__n_neighbors": 25,
+    "clf__weights": "distance",
+    "select__k": "all"
   },
   "Decision Tree": {
-    "clf__criterion": "entropy",
     "clf__max_depth": null,
-    "clf__min_samples_leaf": 5,
-    "select__k": 2000
+    "clf__min_samples_leaf": 1,
+    "select__k": 3000
   },
   "Random Forest": {
-    "clf__max_depth": null,
-    "clf__min_samples_leaf": 2,
-    "clf__n_estimators": 100,
+    "clf__max_features": "log2",
+    "clf__min_samples_leaf": 1,
     "select__k": "all"
   },
   "Naive Bayes": {
-    "clf__alpha": 0.01,
-    "select__k": 2000
+    "clf__alpha": 0.5,
+    "select__k": "all"
   },
   "Logistic Regression": {
-    "clf__C": 10,
-    "select__k": 2000
+    "clf__C": 3,
+    "select__k": "all"
   },
   "Linear SVM": {
-    "clf__C": 10,
+    "clf__C": 0.3,
     "select__k": "all"
   }
 }

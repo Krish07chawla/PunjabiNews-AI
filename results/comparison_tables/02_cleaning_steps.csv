@@ -1,5 +1,7 @@
 Step,Articles
-Raw articles,2672
-After removing empty text,2670
-After removing exact duplicates,2669
-After removing near duplicates,2655
+Raw articles,10011
+After removing empty or very short texts,10005
+After removing exact duplicates,9988
+After removing near duplicates (similarity above 0.7),9865
+After removing look-alikes of articles in another split,9492
+Balanced dataset (1200 per class),7200

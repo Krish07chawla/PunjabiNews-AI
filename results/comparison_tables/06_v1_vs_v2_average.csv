@@ -1,0 +1,7 @@
+Benchmark,Input,Texts,Version 1,Version 2,Change,"Version 2, four classes allowed",Share answered Agriculture or Education
+Version 1 test set,article,399,0.952,0.9327,-0.0193,0.9459,0.0197
+Version 1 test set,headline,294,0.7133,0.8129,0.0996,0.8328,0.0301
+New test texts,article,348,0.9089,0.9179,0.009,0.9454,0.0394
+New test texts,headline,348,0.7036,0.8362,0.1326,0.8834,0.0731
+Unseen publishers,article,310,0.9585,0.9327,-0.0258,0.9664,0.0475
+Unseen publishers,headline,310,0.7392,0.8733,0.1341,0.9115,0.0604

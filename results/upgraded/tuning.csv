@@ -1,7 +1,0 @@
-model,best_params,cv_macro_f1,search_seconds
-KNN,"{""clf__n_neighbors"": 15, ""clf__weights"": ""distance""}",0.9256599154759789,7.313002374000007
-Decision Tree,"{""clf__min_samples_leaf"": 3}",0.7749517714903483,9.25585524500002
-Random Forest,"{""clf__min_samples_leaf"": 1}",0.9010296115497805,23.97721894999995
-Naive Bayes,"{""clf__alpha"": 0.1}",0.9383196479636693,5.082511142000044
-Logistic Regression,"{""clf__C"": 10}",0.9379543244958106,9.500097731999972
-Linear SVM,"{""clf__C"": 0.5}",0.9413353659313867,5.650008231000015

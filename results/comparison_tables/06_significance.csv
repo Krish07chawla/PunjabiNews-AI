@@ -1,0 +1,7 @@
+Model A,Model B,Input,Only A correct,Only B correct,p-value
+Punjabi BERT,DNN - Best configuration,articles,35,18,0.027
+Punjabi BERT,DNN - Best configuration,headlines,73,25,0.0
+Punjabi BERT,Linear SVM,articles,33,16,0.0213
+Punjabi BERT,Linear SVM,headlines,75,21,0.0
+DNN - Best configuration,Linear SVM,articles,13,13,1.0
+DNN - Best configuration,Linear SVM,headlines,32,26,0.5118

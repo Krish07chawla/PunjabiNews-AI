@@ -1,0 +1,15 @@
+{
+  "read": 842316,
+  "labelled": 78165,
+  "unusable": 1148,
+  "repeated headline": 3505,
+  "candidates_per_class": {
+    "Entertainment": 31948,
+    "Sports": 21923,
+    "Business": 10317,
+    "Education": 3130,
+    "Politics": 2424,
+    "Agriculture": 1422
+  },
+  "raw_rows": 10011
+}

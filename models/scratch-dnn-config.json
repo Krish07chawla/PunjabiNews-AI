@@ -1,1 +1,0 @@
-{"layer_sizes":[2500,64,64,6],"activation":"leaky_relu","configuration":{"neurons":64,"lr":0.001,"dropout":0.2,"l2":0.0001,"activation":"leaky_relu","init":"he","layers":2}}

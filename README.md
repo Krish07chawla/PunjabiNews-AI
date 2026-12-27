@@ -1,148 +1,135 @@
-<div align="center">
-
 # PunjabiNews AI
 
-### Regional language intelligence for Punjabi news
+**Classifies Punjabi news into six sections with a neural network written from scratch in NumPy, compared with six classical models and a fine-tuned Punjabi BERT.**
 
-**An end-to-end NLP and machine learning project | UCS551 Conversational AI**
+Mini project for UCS551 (Conversational AI: Accelerated Data Science), Thapar Institute of Engineering and Technology.
 
-[**Launch live classifier**](https://punjabinews-ai.netlify.app/) · [**Watch website demo**](https://punjabinews-ai.netlify.app/watch.html#demo) · [**Watch use-case reel**](https://punjabinews-ai.netlify.app/watch.html#reel) · [**Research methodology**](RESEARCH.md)
+**Krish Chawla · Ishaan Jain · Kushagar Pathania** — Thapar Institute of Engineering and Technology
 
-[![Website walkthrough — actual classifier output](website/media/demo-poster.jpg)](https://punjabinews-ai.netlify.app/watch.html#demo)
-
-</div>
-
-## What problem does it solve?
-
-Punjabi-language news platforms publish thousands of stories across multiple subjects. Manual tagging is time-consuming; English-focused tools often do not adequately support Gurmukhi. This project investigates automatic, privacy-preserving Punjabi topic classification for publishers, readers, researchers and content discovery.
-
-Paste a Punjabi headline or full article, and the tool can identify Business, Entertainment, Sports, Politics, Education and Health.
-
-- **Multi-label:** identify more than one valid topic with independent sigmoid outputs.
-- **Single-label:** classify the primary topic or compare seven trained models.
-- **Research:** inspect the measured results, dataset provenance and limitations.
-- **Private inference:** actual exported weights run locally in the browser; no API key or sign-in.
+[**Launch the live Vercel website**](https://punjabinews-ai-website.vercel.app) · [**Final academic report**](report/final_report.pdf) · [**Improvement report**](report/improvement_report.pdf) · [**Submission guide**](SUBMISSION_GUIDE.md)
 
 ## Watch the project
 
 | Website walkthrough | Use-case reel |
-| :---: | :---: |
-| [![Watch actual classifier walkthrough](website/media/demo-poster.jpg)](https://punjabinews-ai.netlify.app/watch.html#demo) | [<img src="website/media/reel-poster.jpg" width="170" alt="Watch the use-case reel">](https://punjabinews-ai.netlify.app/watch.html#reel) |
-| [Play walkthrough](https://punjabinews-ai.netlify.app/watch.html#demo) | [Play reel](https://punjabinews-ai.netlify.app/watch.html#reel) |
+| :--: | :--: |
+| [![Actual website captures — demo](media/demo-poster.jpg)](https://github.com/Krish07chawla/PunjabiNews-AI/blob/main/media/website-demo.mp4) | [<img src="media/reel-poster.jpg" width="180" alt="Use-case reel">](https://github.com/Krish07chawla/PunjabiNews-AI/blob/main/media/use-case-reel.mp4) |
+| [Open demo MP4](media/website-demo.mp4) | [Open reel MP4](media/use-case-reel.mp4) |
+| [Direct video file](https://raw.githubusercontent.com/Krish07chawla/PunjabiNews-AI/main/media/website-demo.mp4) | [Direct video file](https://raw.githubusercontent.com/Krish07chawla/PunjabiNews-AI/main/media/use-case-reel.mp4) |
 
-The walkthrough is assembled from authentic browser captures of the working website. Both videos play on the hosted page.
+The walkthrough is assembled from genuine captures of the updated Vercel site. Both videos are included in the repository. If GitHub opens an MP4 as a download, use the direct file or play it locally.
 
-## Test the AI yourself
+## Try the classifier
 
 <details>
-<summary><b>Example 1 · Politics + Entertainment (multi-label)</b></summary>
+<summary><b>Single topic — Sports</b></summary>
 
-```text
-ਪੰਜਾਬੀ ਅਦਾਕਾਰ ਨੇ ਸਿਆਸੀ ਪਾਰਟੀ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਣ ਤੋਂ ਬਾਅਦ ਵਿਧਾਨ ਸਭਾ ਚੋਣਾਂ ਲੜਨ ਦਾ ਐਲਾਨ ਕੀਤਾ।
-```
+Paste: ਭਾਰਤੀ ਕ੍ਰਿਕਟ ਟੀਮ ਨੇ ਮੈਚ ਜਿੱਤਿਆ।
 
-Observed result: **Politics (95.9%) + Entertainment (31.9%)**. These are independent, uncalibrated topic scores, not guaranteed probabilities.
-
+Select **One section**.
 </details>
+
 <details>
-<summary><b>Example 2 · Sports (single-label)</b></summary>
+<summary><b>Several topics — Sports + Politics</b></summary>
 
-```text
-ਪੰਜਾਬ ਦੀ ਕ੍ਰਿਕਟ ਟੀਮ ਨੇ ਫਾਈਨਲ ਮੈਚ ਜਿੱਤ ਕੇ ਟਰਾਫੀ ਆਪਣੇ ਨਾਮ ਕੀਤੀ।
-```
+Paste: Indian Cricketer: ਟੀਮ ਇੰਡੀਆ ਦੇ ਤੇਜ਼ ਗੇਂਦਬਾਜ਼ ਦੀ ਸਿਆਸਤ 'ਚ ਐਂਟਰੀ, ਇਸ ਪਾਰਟੀ ਦਾ ਬਣੇ ਹਿੱਸਾ, ਜਾਣੋ ਕਿੱਥੋ ਲੜਨਗੇ ਚੋਣ...
 
-Try selecting Single-label → Compare all models.
-
-</details>
-<details>
-<summary><b>Example 3 · Health</b></summary>
-
-```text
-ਸਿਹਤ ਵਿਭਾਗ ਨੇ ਹਸਪਤਾਲਾਂ ਵਿੱਚ ਮਰੀਜ਼ਾਂ ਦੀ ਜਾਂਚ ਅਤੇ ਟੀਕਾਕਰਨ ਲਈ ਵਿਸ਼ੇਸ਼ ਮੁਹਿੰਮ ਸ਼ੁਰੂ ਕੀਤੀ।
-```
-
-Try the multi-label or single-label modes.
-
+Select **Several topics**. In a verified live test this returned Politics (96.6%) and Sports (91.6%). These independent topic scores are not calibrated probabilities.
 </details>
 
-## Measured results
+Sections: Politics, Sports, Business, Entertainment, Agriculture, Education. Input: a headline or a full article in Gurmukhi script.
 
-| Model | Accuracy | Macro F1 |
-|---|---:|---:|
-| Logistic Regression | 96.49% | 95.73% |
-| Linear SVM | **96.99%** | 96.32% |
-| Naive Bayes | 96.74% | 96.07% |
-| KNN | 96.61% | 95.82% |
-| Decision Tree | 87.83% | 86.40% |
-| Random Forest | 95.73% | 95.31% |
-| NumPy Scratch DNN | **96.99%** | **96.35%** |
+## Results
+1,107 test articles and 1,002 test headlines, none of them used for training or tuning.
 
-Single-label test: 797 held-out records, group-separated from training and validation.
+| Model | Accuracy, articles | Accuracy, headlines | Training time |
+|---|---|---|---|
+| Punjabi BERT, fine-tuned (PyTorch) | 95.6% | 92.2% | 98 min |
+| **Neural network from scratch (NumPy)** | 94.0% | 87.4% | 6 s |
+| Linear SVM | 94.0% | 86.8% | 1 s |
+| Logistic Regression | 93.8% | 86.7% | 2 s |
+| KNN | 93.7% | 86.9% | < 1 s |
+| Random Forest | 92.7% | 85.2% | 15 s |
+| Naive Bayes | 92.5% | 87.0% | < 1 s |
+| Decision Tree | 84.9% | 73.4% | 2 s |
 
-**Experimental multi-label DNN:** 75.27% micro F1, 71.43% macro F1, 46.43% exact match on 28 overlap-enriched AI-reviewed test headlines. This is a separate task with a small evaluation set, not directly comparable to single-label accuracy. The model does not force two topics. Scores are uncalibrated.
+- The NumPy network ties with the best classical model. Their difference is not statistically significant.
+- Punjabi BERT is significantly better, above all on headlines, but trains about 900 times longer.
+- On newspapers that were never in the training data, the NumPy network keeps a macro F1 of 0.917 (articles) and 0.846 (headlines).
 
-## Dataset and architecture
+## What is in it
+- **Data:** 7,200 real articles, 1,200 per section, from two public research datasets. Records retain source metadata and label evidence; article URLs are retained where the source corpus records them. Similar stories are grouped before splitting.
+- **Neural network from scratch:** forward pass, backpropagation, four activations, three initializations, six optimizers, L1, L2, dropout and early stopping. NumPy only. Gradients are checked numerically (largest relative error 6e-10).
+- **Several topics in one text:** a second scratch network with six sigmoid outputs. It finds exactly the right pair of topics in 69% of joined test articles and 48% of joined test headlines (12% and 13% with a cut-off on the single-label network). It was trained and tested on joined texts, because no Punjabi data with confirmed multiple labels exists in our sources.
+- **Experiments:** optimizers, activations, learning rate, batch size, depth, width, epochs, momentum, regularization, and a 40-trial random search.
+- **Honest evaluation:** confidence intervals, McNemar tests, unseen publishers, 2026 headlines, and a comparison with version 1 of the project.
+- **Website:** nine trained models run in the browser, with a side-by-side comparison and a mode for several topics. Text cleaning, TF-IDF and inference are written again in plain JavaScript and tested against Python.
 
-**5,304 unique source records** from AI4Bharat IndicNLP (2,655) and L3Cube-IndicNews (2,649); 3,572 article bodies and 4,529 usable headlines overlap within these records. Six source categories, group-separated train/validation/test partitions. The multi-label model additionally uses weak labels and constructed mixtures, which are not new independent news articles.
-
-```mermaid
-flowchart LR
-    A[Punjabi text] --> B[Normalization]
-    B --> C[TF-IDF and feature selection]
-    C --> D[Seven single-label models]
-    C --> E[Multi-label NumPy DNN]
-    D --> F[Top category and comparison]
-    E --> G[Independent topic scores]
+## Try it
 ```
-
-Tech stack: Python, NumPy, scikit-learn, Pandas, Jupyter, JavaScript, HTML and CSS. See [data provenance](dataset/DATA_SOURCES.md) and [full methodology](RESEARCH.md).
-
-## Run locally
-
-```bash
-git clone https://github.com/Krish07chawla/PunjabiNews-AI.git
-cd PunjabiNews-AI
-python -m http.server 8000 --directory website
-```
-
-Open http://localhost:8000. No API key or ML package is needed for website inference.
-
-## Reproduce and evaluate
-
-See [RESEARCH.md](RESEARCH.md) for the training commands, optional Punjabi-BERT plan and results. BERT training was **not performed** in this delivery.
-
-```bash
+python scripts/restore_large_files.py
 pip install -r requirements.txt
-python upgrade/restore_artifacts.py
-python -m unittest discover -s tests -v
-node tests/test_browser.mjs
-node tests/test_multilabel.mjs
+python scripts/predict.py "ਭਾਰਤੀ ਟੀਮ ਨੇ ਮੈਚ ਜਿੱਤਿਆ"      # one prediction
+cd webapp && python -m http.server 8000               # website at http://localhost:8000
+```
+Opening `webapp/index.html` directly from the disk does not work, because browsers then block loading the model files.
+
+## Run the notebooks
+**On your computer:** `jupyter notebook`, then run the notebooks 01 to 07 in order.
+
+**In Google Colab:** open a notebook, run the first cell and upload the project ZIP when it asks for it. Then choose Runtime > Run all. Each notebook can also be run on its own, because the files made by earlier notebooks are included.
+
+| Notebook | Content | Time (2 CPU cores) |
+|---|---|---|
+| 01_Data_Collection_EDA | sources, labels, data quality | under 1 min |
+| 02_Preprocessing_Feature_Extraction | cleaning, splits, leakage tests, BoW, TF-IDF, feature selection | 5 min |
+| 03_Traditional_ML | grid search for six models | 15 min |
+| 04_DNN_From_Scratch | the network and the gradient check | 1 min |
+| 05_Experiments_Evaluation | all experiments, final test, error analysis | 85 min |
+| 06_BERT_and_Version_Comparison | evaluates BERT, version 1 against version 2 | 1 min |
+| 07_Multilabel_Classification | network for several topics in one text | 2 min |
+
+To collect the data again (3.8 GB download): delete `dataset/raw.csv` and run `python scripts/collect_data.py`.
+
+To train Punjabi BERT again: `pip install torch transformers`, then `python scripts/train_bert.py` (about 100 minutes on a CPU; use a GPU runtime if you can). The weights (about 950 MB) are not in the repository, but the predictions are, so notebook 6 runs without them.
+
+## Project structure
+```
+dataset/       raw.csv, processed.csv, features.npz, live_test.csv (2026 headlines), label_audit.csv,
+               split.csv (fixed split), collection_log.json
+notebooks/     01 to 07, already executed
+src/           neural_network.py, optimizers.py, regularization.py  (the from-scratch part)
+               preprocessing.py, data.py, evaluation.py, multilabel.py
+scripts/       collect_data.py, build_dataset.py, collect_live_test.py, train_bert.py, predict.py, export_web.py
+models/        dnn_best.npz, dnn_adam.npz, dnn_multilabel.npz, traditional_models.joblib
+results/       graphs/, comparison_tables/, BERT predictions and training log
+baseline_v1/   files of version 1 that the comparison needs
+webapp/        the website (static files) and its tests
+report/        final_report.pdf, improvement_report.pdf
 ```
 
-## Explore the repository
+## Tests
+```
+node webapp/tests/parity.js          # JavaScript and Python give the same answers
+python webapp/tests/ui_test.py       # website in a real browser (needs playwright and Chrome)
+```
 
-| Folder | Contents |
-|---|---|
-| [website/](website/) | Static classifier, model exports and two playable videos |
-| [dataset/](dataset/) | Data and source attribution |
-| [src/](src/) | NumPy algorithms, feature processing and evaluation |
-| [upgrade/](upgrade/) | Reproducible data and training pipeline |
-| [notebooks/](notebooks/) | Original experiments and upgraded pipeline |
-| [models/](models/) | Trained artifacts |
-| [results/](results/) | Metrics, plots and test predictions |
-| [tests/](tests/) | Python tests and JavaScript/Python parity |
-| [report/](report/) | Academic report and project-improvement report |
+Notebooks 1 to 6 were also run from a clean copy with NumPy 2.1 / scikit-learn 1.6 and with NumPy 2.5 / scikit-learn 1.9. The final results agree to four decimals.
 
-### Academic reports
+## Deploy the website
+The site is static, so any host works. No server or API key is needed.
+- **Vercel:** import the GitHub repository, set *Root Directory* to `webapp` and *Framework Preset* to *Other*, then deploy. Or run `npx vercel --prod` inside `webapp`.
+- **GitHub Pages:** publish the content of `webapp` as the `gh-pages` branch: `git subtree push --prefix webapp origin gh-pages`, then choose that branch under Settings > Pages.
 
-- [Final expanded academic report](report/Expanded_Academic_Report_Multilabel.pdf)
-- [Project improvement report](report/Project_Improvement_Report_Multilabel.pdf)
-- [Multi-label extension methodology](report/Multi_Label_Extension.md)
+The GitHub copy stores the two large CSVs as gzip and the traditional model artifact in byte-preserving parts. Run `python scripts/restore_large_files.py` once after cloning to restore the original filenames. The static website does not require restoration.
 
-### Limitations and responsible use
+## Data and licences
+| Source | Licence stated by the authors | Paper |
+|---|---|---|
+| [AI4Bharat IndicNLP News](https://github.com/ai4bharat/indicnlp_corpus), via a [Hugging Face mirror](https://huggingface.co/datasets/Sakshamrzt/IndicNLP-Multilingual) | CC BY-NC-SA 4.0 | arXiv:2005.00085 |
+| [Varta](https://huggingface.co/datasets/rahular/varta), Punjabi part | CC BY 4.0 | arXiv:2305.05858 |
+| [Punjabi BERT](https://huggingface.co/l3cube-pune/punjabi-bert) | CC BY 4.0 | L3Cube Pune |
 
-Topic classification is not fact-checking. Short, unfamiliar or mixed-language text may be uncertain; labels are inherited or AI-reviewed, and the experimental multi-label test is small. The source corpus is **CC BY-NC-SA 4.0**. Academic and non-commercial research use only; see the [data sources](dataset/DATA_SOURCES.md) for attribution and licensing.
+The newspapers keep the copyright of their articles. Use this project for non-commercial education only.
 
----
-
-**Krish Chawla** · Punjabi-language NLP · Academic research project
+## Limitations
+Labels come from newspaper sections and contain some noise; independent annotators have not confirmed them. Agriculture comes mainly from two newspapers. Most training articles are from 2018 to 2022. News outside the six sections is still forced into one of them. High confidence does not guarantee a correct answer.

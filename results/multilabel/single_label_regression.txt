@@ -1,9 +1,0 @@
-KNN: 12 Python/JS matches, max score error 4.12e-8
-Decision Tree: 12 Python/JS matches, max score error 0.00e+0
-Random Forest: 12 Python/JS matches, max score error 4.00e-8
-Naive Bayes: 12 Python/JS matches, max score error 5.26e-8
-Logistic Regression: 12 Python/JS matches, max score error 5.17e-8
-Linear SVM: 12 Python/JS matches, max score error 1.12e-7
-Scratch DNN: 12 Python/JS matches, max score error 1.93e-7
-Unseen sample prediction: Sports
-PASS: 84 prediction/score parity cases; input validation and unseen sample

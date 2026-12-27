@@ -8,7 +8,7 @@ import seaborn as sns
 from sklearn.metrics import (accuracy_score, precision_score, recall_score, f1_score,
                              roc_auc_score, confusion_matrix)
 
-CLASS_NAMES = ["Business", "Entertainment", "Sports", "Politics"]     # label ids 0, 1, 2, 3
+CLASS_NAMES = ["Business", "Entertainment", "Sports", "Politics", "Agriculture", "Education"]   # ids 0 to 5
 COLORS = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
 GRAPHS, TABLES = "results/graphs", "results/comparison_tables"
 
@@ -21,12 +21,14 @@ def set_style():
 
 
 def save_plot(name):
+    os.makedirs("results/graphs", exist_ok=True)
     plt.tight_layout()
     plt.savefig(os.path.join(GRAPHS, name + ".png"), bbox_inches="tight")
     plt.show()
 
 
 def save_table(df, name, index=False):
+    os.makedirs("results/comparison_tables", exist_ok=True)
     df.to_csv(os.path.join(TABLES, name + ".csv"), index=index)
     return df
 
@@ -63,7 +65,7 @@ def plot_confusion(ax, y_true, y_pred, title):
     sns.heatmap(confusion_matrix(y_true, y_pred), annot=True, fmt="d", cmap="Blues", cbar=False,
                 xticklabels=CLASS_NAMES, yticklabels=CLASS_NAMES, ax=ax, linewidths=1)
     ax.set(title=title, xlabel="Predicted", ylabel="Actual")
-    ax.tick_params(axis="x", rotation=30)
+    ax.tick_params(axis="x", rotation=40)
 
 
 def bootstrap_ci(y_true, y_pred, n=2000, seed=0):

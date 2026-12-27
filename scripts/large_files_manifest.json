@@ -1,0 +1,25 @@
+{
+  "dataset/raw.csv": {
+    "method": "gzip",
+    "parts": [
+      "dataset/raw.csv.gz"
+    ],
+    "sha256": "abf9d6f5a81d52befcfdb3ebaae3476b7b2851b685800c2d9f8a55336abf66b0"
+  },
+  "dataset/processed.csv": {
+    "method": "gzip",
+    "parts": [
+      "dataset/processed.csv.gz"
+    ],
+    "sha256": "2dabdfe2149cae13941b9463f112b74eb566fba2422135368f042d5f188e0362"
+  },
+  "models/traditional_models.joblib": {
+    "method": "concat",
+    "parts": [
+      "models/traditional_models.joblib.part00",
+      "models/traditional_models.joblib.part01",
+      "models/traditional_models.joblib.part02"
+    ],
+    "sha256": "c946a91742f1b1159c780018a9359cb8970ac79cd4b9ed7593cbd63ca8e68f25"
+  }
+}

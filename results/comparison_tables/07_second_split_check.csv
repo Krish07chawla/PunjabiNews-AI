@@ -1,0 +1,27 @@
+Model,Input,"Accuracy, main split","Macro F1, main split","Accuracy, second split","Macro F1, second split"
+KNN,article,0.9368,0.9374,0.932,0.9323
+KNN,headline,0.8693,0.8681,0.872,0.8678
+Decision Tree,article,0.8491,0.8497,0.8375,0.8374
+Decision Tree,headline,0.7335,0.7336,0.7185,0.7167
+Random Forest,article,0.9268,0.9276,0.9357,0.9356
+Random Forest,headline,0.8523,0.8503,0.8638,0.8589
+Naive Bayes,article,0.925,0.926,0.932,0.9318
+Naive Bayes,headline,0.8703,0.8695,0.8831,0.8799
+Logistic Regression,article,0.9377,0.9383,0.9412,0.941
+Logistic Regression,headline,0.8673,0.8669,0.8831,0.8794
+Linear SVM,article,0.9404,0.9411,0.9403,0.9402
+Linear SVM,headline,0.8683,0.8677,0.8872,0.883
+DNN - Batch GD,article,0.1843,0.1014,0.2544,0.1745
+DNN - Batch GD,headline,0.1946,0.103,0.2571,0.1797
+DNN - SGD,article,0.9341,0.9347,0.9366,0.9365
+DNN - SGD,headline,0.8533,0.8533,0.8679,0.8638
+DNN - Mini-Batch GD,article,0.9359,0.9365,0.9357,0.9357
+DNN - Mini-Batch GD,headline,0.8443,0.844,0.873,0.8696
+DNN - Momentum,article,0.9368,0.9374,0.9348,0.935
+DNN - Momentum,headline,0.8543,0.8529,0.878,0.8754
+DNN - RMSProp,article,0.9404,0.9411,0.9394,0.9395
+DNN - RMSProp,headline,0.8713,0.8714,0.8791,0.8756
+DNN - Adam,article,0.9313,0.932,0.933,0.9328
+DNN - Adam,headline,0.8643,0.8626,0.8679,0.8637
+DNN - Best configuration,article,0.9404,0.9407,0.9357,0.9359
+DNN - Best configuration,headline,0.8743,0.8735,0.8923,0.889

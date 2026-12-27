@@ -37,14 +37,17 @@ class NeuralNetwork:
     layer_sizes : e.g. [2000, 64, 32, 4] = 2000 inputs, two hidden layers, 4 classes.
                   Use 1 output unit for binary problems (sigmoid + binary cross-entropy);
                   with 2 or more units softmax + categorical cross-entropy is used.
+    multilabel  : True gives every output unit its own sigmoid, so that several classes can be
+                  right at the same time. Targets are then rows of 0 and 1.
     """
 
     def __init__(self, layer_sizes, activation="relu", init="he",
-                 l1=0.0, l2=0.0, dropout=0.0, seed=42, dtype=np.float32):
+                 l1=0.0, l2=0.0, dropout=0.0, seed=42, dtype=np.float32, multilabel=False):
         self.layer_sizes, self.activation = layer_sizes, activation
         self.act, self.act_deriv = ACTIVATIONS[activation]
         self.l1, self.l2, self.dropout, self.dtype = l1, l2, dropout, dtype
-        self.binary = layer_sizes[-1] == 1
+        self.binary, self.multilabel = layer_sizes[-1] == 1, multilabel
+        self.sigmoid_output = self.binary or multilabel
         self.rng = np.random.default_rng(seed)
         self.params = []                                   # [W1, b1, W2, b2, ...]
         for n_in, n_out in zip(layer_sizes[:-1], layer_sizes[1:]):
@@ -60,7 +63,7 @@ class NeuralNetwork:
             W, b = self.params[2 * i], self.params[2 * i + 1]
             z = self.a[-1] @ W + b
             if i == self.n_layers - 1:                     # output layer
-                a = sigmoid(z) if self.binary else softmax(z)
+                a = sigmoid(z) if self.sigmoid_output else softmax(z)
             else:                                          # hidden layer
                 a = self.act(z)
                 mask = None
@@ -77,8 +80,8 @@ class NeuralNetwork:
         """Binary or categorical cross-entropy, averaged over samples."""
         eps = 1e-7
         P = np.clip(P, eps, 1 - eps)
-        if self.binary:
-            return float(-np.mean(Y * np.log(P) + (1 - Y) * np.log(1 - P)))
+        if self.sigmoid_output:                            # one yes/no question per output unit
+            return float(-np.mean(np.sum(Y * np.log(P) + (1 - Y) * np.log(1 - P), axis=1)))
         return float(-np.mean(np.sum(Y * np.log(P), axis=1)))
 
     def total_loss(self, P, Y):
@@ -111,6 +114,8 @@ class NeuralNetwork:
 
     # ---------- Training ----------
     def _targets(self, y):
+        if self.multilabel:
+            return np.asarray(y, dtype=self.dtype)
         if self.binary:
             return np.asarray(y, dtype=self.dtype).reshape(-1, 1)
         return np.eye(self.layer_sizes[-1], dtype=self.dtype)[y]    # one-hot
@@ -155,6 +160,8 @@ class NeuralNetwork:
         return self.forward(X.astype(self.dtype), training=False)
 
     def _classes(self, P):
+        if self.multilabel:
+            return (P >= 0.5).astype(int)
         return (P[:, 0] >= 0.5).astype(int) if self.binary else P.argmax(axis=1)
 
     def predict(self, X):

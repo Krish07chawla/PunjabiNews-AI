@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PunjabiNews AI</title>
+<meta name="description" content="Paste a Punjabi headline or article and see its news section. Trained models run in your browser, find one or several topics, and can be compared side by side.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Mukta+Mahee:wght@400;600;700&family=Newsreader:opsz,wght@6..72,500&display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230b5d4a'/%3E%3Cpath d='M8 9h16M11 9v7a5 5 0 0 0 10 0V9M21 9v15' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><nav class="wrap"><a class="brand" href="#top"><i lang="pa" aria-hidden="true">ਪ</i>PunjabiNews AI</a><span class="links"><a href="#compare">Compare</a><a href="#results">Results</a><a href="#several">Topics</a><a href="#training">Training</a><a href="#data">Dataset</a><a href="#about">About</a></span></nav></header>
+
+<main class="wrap hero" id="top">
+  <div class="intro">
+    <h1>Punjabi news, sorted in a second</h1>
+    <p>Paste a headline or a full article. Models trained on 7,200 real news stories find its section, and show you which words decided it.</p>
+  </div>
+  <div class="tool">
+    <section class="ask">
+      <div class="seg" id="modeSeg" role="group" aria-label="Mode"></div>
+      <label for="text">News text in Gurmukhi script</label>
+      <textarea id="text" lang="pa" spellcheck="false" placeholder="ਇੱਥੇ ਖ਼ਬਰ ਲਿਖੋ ਜਾਂ ਪੇਸਟ ਕਰੋ"></textarea>
+      <div class="meta"><span id="count">0 words</span><button id="clear" type="button">Clear</button></div>
+      <p class="hint">Real headlines that the models have not seen:</p><div id="examples" class="chips"></div>
+      <div class="row" id="modelRow"><label for="model">Model</label><select id="model"></select></div>
+      <p class="note" id="multiNote" hidden>This network checks each of the six topics on its own, so one sentence can have several topics.</p>
+      <button id="all" class="main" type="button">Compare all models</button>
+    </section>
+    <section class="answer" id="answer" aria-live="polite"><p id="said" class="sr"></p><div id="verdict"></div><div id="weave"></div><div id="why"></div></section>
+  </div>
+</main>
+
+<section class="wrap sec" id="sections">
+  <h2>The six sections</h2><p>The percentage shows how many test articles of a section the best NumPy network recognises. Choose a section to try its example.</p>
+  <div class="cats" id="cats"></div>
+</section>
+
+<section class="wrap sec" id="compare">
+  <h2>Compare all models</h2><p>Eight models read the text you entered above, side by side. The third view compares the measured accuracy and speed of all models, including Punjabi BERT.</p>
+  <div class="card"><div class="seg" id="cmpSeg" role="group" aria-label="Comparison view"></div><div id="live"><div id="agree"></div><button id="rf" type="button">Add Random Forest (large download, 23 MB)</button></div><div id="facts" hidden></div></div>
+</section>
+
+<section class="wrap sec" id="results">
+  <h2 id="resultsTitle">Measured accuracy</h2><p id="resultsText"></p>
+  <div class="card"><div class="seg" id="viewSeg" role="group" aria-label="Test texts"></div><div id="perf"></div><p class="note" id="perfNote"></p></div>
+  <div class="two">
+    <div class="card"><h3>Where a model makes mistakes</h3><div class="row"><label for="cmModel">Model</label><select id="cmModel"></select></div><div id="cm"></div></div>
+    <div class="card"><h3>How well it generalises</h3><p id="genText"></p><div id="gen"></div></div>
+  </div>
+  <div class="card"><h3>Original project against this version</h3><p id="verText"></p><div id="versions"></div></div>
+</section>
+
+<section class="wrap sec" id="several">
+  <h2>Several topics in one text</h2><p>A cricketer joins a political party: that is Sports and Politics. A second NumPy network answers six separate yes or no questions, one for each topic.</p>
+  <div class="card"><div class="seg" id="multiSeg" role="group" aria-label="Kind of text"></div><div id="multiBars"></div><p class="note">Share of test texts with exactly the right set of topics. Our articles have one label each. Texts with two topics are therefore two real texts joined together, and the result on real mixed stories can differ. For a text with only one topic, the "One section" mode is more exact.</p></div>
+</section>
+
+<section class="wrap sec" id="training">
+  <h2>Six optimizers, one network</h2><p>The neural network is written in NumPy, without a deep learning framework. In this experiment all six optimizers start from the same weights and see the data 20 times.</p>
+  <div class="card"><div class="seg" id="curveSeg" role="group" aria-label="Measure"></div><figure><div id="curves"></div></figure><div class="scroll" id="optTable"></div></div>
+  <div class="two"><div class="card"><h3>Regularization</h3><p id="regText"></p><div id="reg"></div></div><div class="card"><h3>Hyperparameters</h3><div class="row"><label for="sweep">Setting</label><select id="sweep"></select></div><div id="sweepBars"></div></div></div>
+</section>
+
+<section class="wrap sec" id="data">
+  <h2>7,200 real articles, 1,200 per section</h2><p>The articles come from two public research datasets, AI4Bharat IndicNLP News and Varta. The label is the section in which the newspaper itself published the story. Nothing was generated or translated.</p>
+  <div class="two"><div class="card"><h3>From raw to clean</h3><div id="steps"></div></div><div class="card"><h3>Words that mark each section</h3><div id="words"></div></div></div>
+  <div class="card"><h3>Articles by publisher</h3><p>Several newspapers contribute to each section, so that a model learns the topic and not one paper's style.</p><div class="scroll" id="pubs"></div></div>
+</section>
+
+<footer id="about"><div class="wrap two">
+  <div><h2>About this project</h2><p>A UCS551 (Conversational AI: Accelerated Data Science) mini project. The code, notebooks, report and trained models are in the project repository.</p><p>The page loads the trained weights and repeats the Python steps in JavaScript: text cleaning, TF-IDF, then the model. An automated test checks that both give the same answers.</p></div>
+  <div><h2>Limits</h2><ul><li>Finding several topics is experimental. It was trained and tested on joined texts.</li><li>It knows six sections. Other news, such as crime or health, is still forced into one of them.</li><li>The training articles are from 2018 to 2022.</li><li>Punjabi must be in Gurmukhi script, not Shahmukhi or Roman letters.</li><li>A high confidence is not proof. Models can be sure and wrong.</li><li>Punjabi BERT was tested offline. It is too large (about 950 MB) to run on this page, so only its measured results are shown.</li></ul></div>
+</div><p class="wrap team">Krish Chawla, Ishaan Jain and Kushagar Pathania. Thapar Institute of Engineering and Technology, Patiala.</p></footer>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

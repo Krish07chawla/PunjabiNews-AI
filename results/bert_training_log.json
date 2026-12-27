@@ -1,0 +1,35 @@
+{
+  "settings": {
+    "model": "l3cube-pune/punjabi-bert",
+    "epochs": 3,
+    "batch": 16,
+    "lr": 5e-05,
+    "max_len": 96,
+    "freeze_layers": 6,
+    "out": "models/punjabi-bert"
+  },
+  "device": "cpu",
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7691739809198596,
+      "val_loss": 0.25301531600717264,
+      "val_macro_f1": 0.9381784920459072
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1758627472148968,
+      "val_loss": 0.19555216048838944,
+      "val_macro_f1": 0.9508553392923424
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.10564098624790234,
+      "val_loss": 0.20413281214591608,
+      "val_macro_f1": 0.9493816653209693
+    }
+  ],
+  "train_seconds": 5902.3,
+  "inference_ms_per_text": 57.82,
+  "trainable_parameters": 43122438
+}

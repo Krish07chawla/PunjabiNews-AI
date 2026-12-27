@@ -1,0 +1,7 @@
+Topic,Threshold,Precision,Recall,F1
+Business,0.42,0.8037,0.7979,0.8008
+Entertainment,0.42,0.8977,0.8671,0.8821
+Sports,0.38,0.9291,0.8649,0.8959
+Politics,0.34,0.8466,0.8391,0.8428
+Agriculture,0.46,0.8911,0.8384,0.864
+Education,0.3,0.9247,0.9361,0.9304

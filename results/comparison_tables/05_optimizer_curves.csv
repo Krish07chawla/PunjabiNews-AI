@@ -1,0 +1,361 @@
+Optimizer,Epoch,Measure,Value
+Batch GD,1,train_loss,1.79167
+Batch GD,2,train_loss,1.79132
+Batch GD,3,train_loss,1.79098
+Batch GD,4,train_loss,1.79064
+Batch GD,5,train_loss,1.79031
+Batch GD,6,train_loss,1.78999
+Batch GD,7,train_loss,1.78967
+Batch GD,8,train_loss,1.78937
+Batch GD,9,train_loss,1.78907
+Batch GD,10,train_loss,1.78877
+Batch GD,11,train_loss,1.78848
+Batch GD,12,train_loss,1.78819
+Batch GD,13,train_loss,1.78791
+Batch GD,14,train_loss,1.78764
+Batch GD,15,train_loss,1.78737
+Batch GD,16,train_loss,1.7871
+Batch GD,17,train_loss,1.78684
+Batch GD,18,train_loss,1.78658
+Batch GD,19,train_loss,1.78632
+Batch GD,20,train_loss,1.78606
+Batch GD,1,val_loss,1.79196
+Batch GD,2,val_loss,1.79162
+Batch GD,3,val_loss,1.79129
+Batch GD,4,val_loss,1.79096
+Batch GD,5,val_loss,1.79063
+Batch GD,6,val_loss,1.79031
+Batch GD,7,val_loss,1.79
+Batch GD,8,val_loss,1.78969
+Batch GD,9,val_loss,1.7894
+Batch GD,10,val_loss,1.7891
+Batch GD,11,val_loss,1.78882
+Batch GD,12,val_loss,1.78854
+Batch GD,13,val_loss,1.78827
+Batch GD,14,val_loss,1.788
+Batch GD,15,val_loss,1.78774
+Batch GD,16,val_loss,1.78748
+Batch GD,17,val_loss,1.78721
+Batch GD,18,val_loss,1.78695
+Batch GD,19,val_loss,1.7867
+Batch GD,20,val_loss,1.78644
+Batch GD,1,val_acc,0.16797
+Batch GD,2,val_acc,0.16748
+Batch GD,3,val_acc,0.17139
+Batch GD,4,val_acc,0.1748
+Batch GD,5,val_acc,0.17725
+Batch GD,6,val_acc,0.18213
+Batch GD,7,val_acc,0.18799
+Batch GD,8,val_acc,0.18799
+Batch GD,9,val_acc,0.19336
+Batch GD,10,val_acc,0.1958
+Batch GD,11,val_acc,0.19336
+Batch GD,12,val_acc,0.19482
+Batch GD,13,val_acc,0.19287
+Batch GD,14,val_acc,0.19434
+Batch GD,15,val_acc,0.19482
+Batch GD,16,val_acc,0.1958
+Batch GD,17,val_acc,0.19678
+Batch GD,18,val_acc,0.19727
+Batch GD,19,val_acc,0.19678
+Batch GD,20,val_acc,0.19629
+SGD,1,train_loss,0.88129
+SGD,2,train_loss,0.39329
+SGD,3,train_loss,0.28568
+SGD,4,train_loss,0.2333
+SGD,5,train_loss,0.20886
+SGD,6,train_loss,0.18721
+SGD,7,train_loss,0.14883
+SGD,8,train_loss,0.16715
+SGD,9,train_loss,0.12064
+SGD,10,train_loss,0.10767
+SGD,11,train_loss,0.10291
+SGD,12,train_loss,0.08591
+SGD,13,train_loss,0.10059
+SGD,14,train_loss,0.07246
+SGD,15,train_loss,0.08481
+SGD,16,train_loss,0.06159
+SGD,17,train_loss,0.06299
+SGD,18,train_loss,0.05633
+SGD,19,train_loss,0.05382
+SGD,20,train_loss,0.0534
+SGD,1,val_loss,0.88899
+SGD,2,val_loss,0.42944
+SGD,3,val_loss,0.3445
+SGD,4,val_loss,0.3112
+SGD,5,val_loss,0.30852
+SGD,6,val_loss,0.30883
+SGD,7,val_loss,0.27532
+SGD,8,val_loss,0.32629
+SGD,9,val_loss,0.27767
+SGD,10,val_loss,0.27856
+SGD,11,val_loss,0.28502
+SGD,12,val_loss,0.27594
+SGD,13,val_loss,0.31794
+SGD,14,val_loss,0.28331
+SGD,15,val_loss,0.31379
+SGD,16,val_loss,0.29197
+SGD,17,val_loss,0.30315
+SGD,18,val_loss,0.30335
+SGD,19,val_loss,0.31563
+SGD,20,val_loss,0.3306
+SGD,1,val_acc,0.81348
+SGD,2,val_acc,0.90674
+SGD,3,val_acc,0.9126
+SGD,4,val_acc,0.91162
+SGD,5,val_acc,0.91797
+SGD,6,val_acc,0.90186
+SGD,7,val_acc,0.91992
+SGD,8,val_acc,0.88867
+SGD,9,val_acc,0.91797
+SGD,10,val_acc,0.90967
+SGD,11,val_acc,0.91846
+SGD,12,val_acc,0.91797
+SGD,13,val_acc,0.89355
+SGD,14,val_acc,0.91553
+SGD,15,val_acc,0.90234
+SGD,16,val_acc,0.91357
+SGD,17,val_acc,0.91309
+SGD,18,val_acc,0.91406
+SGD,19,val_acc,0.9126
+SGD,20,val_acc,0.90332
+Mini-Batch GD,1,train_loss,1.73614
+Mini-Batch GD,2,train_loss,1.63607
+Mini-Batch GD,3,train_loss,1.48714
+Mini-Batch GD,4,train_loss,1.27926
+Mini-Batch GD,5,train_loss,1.06109
+Mini-Batch GD,6,train_loss,0.85936
+Mini-Batch GD,7,train_loss,0.71279
+Mini-Batch GD,8,train_loss,0.60811
+Mini-Batch GD,9,train_loss,0.54118
+Mini-Batch GD,10,train_loss,0.4765
+Mini-Batch GD,11,train_loss,0.43507
+Mini-Batch GD,12,train_loss,0.40105
+Mini-Batch GD,13,train_loss,0.3774
+Mini-Batch GD,14,train_loss,0.353
+Mini-Batch GD,15,train_loss,0.33883
+Mini-Batch GD,16,train_loss,0.31548
+Mini-Batch GD,17,train_loss,0.30075
+Mini-Batch GD,18,train_loss,0.28789
+Mini-Batch GD,19,train_loss,0.28428
+Mini-Batch GD,20,train_loss,0.26873
+Mini-Batch GD,1,val_loss,1.73728
+Mini-Batch GD,2,val_loss,1.63866
+Mini-Batch GD,3,val_loss,1.49164
+Mini-Batch GD,4,val_loss,1.28605
+Mini-Batch GD,5,val_loss,1.06868
+Mini-Batch GD,6,val_loss,0.87124
+Mini-Batch GD,7,val_loss,0.72841
+Mini-Batch GD,8,val_loss,0.6283
+Mini-Batch GD,9,val_loss,0.56471
+Mini-Batch GD,10,val_loss,0.5047
+Mini-Batch GD,11,val_loss,0.46804
+Mini-Batch GD,12,val_loss,0.43721
+Mini-Batch GD,13,val_loss,0.41697
+Mini-Batch GD,14,val_loss,0.39705
+Mini-Batch GD,15,val_loss,0.38542
+Mini-Batch GD,16,val_loss,0.36585
+Mini-Batch GD,17,val_loss,0.3549
+Mini-Batch GD,18,val_loss,0.34495
+Mini-Batch GD,19,val_loss,0.34816
+Mini-Batch GD,20,val_loss,0.33426
+Mini-Batch GD,1,val_acc,0.47217
+Mini-Batch GD,2,val_acc,0.74902
+Mini-Batch GD,3,val_acc,0.74854
+Mini-Batch GD,4,val_acc,0.87988
+Mini-Batch GD,5,val_acc,0.86328
+Mini-Batch GD,6,val_acc,0.88135
+Mini-Batch GD,7,val_acc,0.88672
+Mini-Batch GD,8,val_acc,0.89355
+Mini-Batch GD,9,val_acc,0.88281
+Mini-Batch GD,10,val_acc,0.90137
+Mini-Batch GD,11,val_acc,0.90576
+Mini-Batch GD,12,val_acc,0.90186
+Mini-Batch GD,13,val_acc,0.89648
+Mini-Batch GD,14,val_acc,0.90771
+Mini-Batch GD,15,val_acc,0.90088
+Mini-Batch GD,16,val_acc,0.91162
+Mini-Batch GD,17,val_acc,0.91357
+Mini-Batch GD,18,val_acc,0.91406
+Mini-Batch GD,19,val_acc,0.90723
+Mini-Batch GD,20,val_acc,0.91016
+Momentum,1,train_loss,1.74486
+Momentum,2,train_loss,1.65262
+Momentum,3,train_loss,1.51403
+Momentum,4,train_loss,1.31657
+Momentum,5,train_loss,1.09773
+Momentum,6,train_loss,0.89224
+Momentum,7,train_loss,0.73533
+Momentum,8,train_loss,0.62286
+Momentum,9,train_loss,0.54529
+Momentum,10,train_loss,0.48425
+Momentum,11,train_loss,0.43976
+Momentum,12,train_loss,0.40475
+Momentum,13,train_loss,0.37775
+Momentum,14,train_loss,0.35591
+Momentum,15,train_loss,0.33853
+Momentum,16,train_loss,0.31781
+Momentum,17,train_loss,0.30276
+Momentum,18,train_loss,0.28993
+Momentum,19,train_loss,0.28014
+Momentum,20,train_loss,0.26707
+Momentum,1,val_loss,1.74607
+Momentum,2,val_loss,1.65502
+Momentum,3,val_loss,1.51832
+Momentum,4,val_loss,1.32274
+Momentum,5,val_loss,1.1046
+Momentum,6,val_loss,0.90344
+Momentum,7,val_loss,0.75034
+Momentum,8,val_loss,0.64224
+Momentum,9,val_loss,0.56758
+Momentum,10,val_loss,0.5119
+Momentum,11,val_loss,0.471
+Momentum,12,val_loss,0.43986
+Momentum,13,val_loss,0.41693
+Momentum,14,val_loss,0.39912
+Momentum,15,val_loss,0.38365
+Momentum,16,val_loss,0.36762
+Momentum,17,val_loss,0.3567
+Momentum,18,val_loss,0.34731
+Momentum,19,val_loss,0.34095
+Momentum,20,val_loss,0.33059
+Momentum,1,val_acc,0.43896
+Momentum,2,val_acc,0.71387
+Momentum,3,val_acc,0.79883
+Momentum,4,val_acc,0.88135
+Momentum,5,val_acc,0.86914
+Momentum,6,val_acc,0.8833
+Momentum,7,val_acc,0.89258
+Momentum,8,val_acc,0.89551
+Momentum,9,val_acc,0.90137
+Momentum,10,val_acc,0.89893
+Momentum,11,val_acc,0.90576
+Momentum,12,val_acc,0.90527
+Momentum,13,val_acc,0.90625
+Momentum,14,val_acc,0.90967
+Momentum,15,val_acc,0.90869
+Momentum,16,val_acc,0.91162
+Momentum,17,val_acc,0.91309
+Momentum,18,val_acc,0.91162
+Momentum,19,val_acc,0.91211
+Momentum,20,val_acc,0.91846
+RMSProp,1,train_loss,0.70038
+RMSProp,2,train_loss,0.34215
+RMSProp,3,train_loss,0.23967
+RMSProp,4,train_loss,0.19419
+RMSProp,5,train_loss,0.16854
+RMSProp,6,train_loss,0.14902
+RMSProp,7,train_loss,0.13416
+RMSProp,8,train_loss,0.12277
+RMSProp,9,train_loss,0.11231
+RMSProp,10,train_loss,0.10436
+RMSProp,11,train_loss,0.09602
+RMSProp,12,train_loss,0.08963
+RMSProp,13,train_loss,0.08347
+RMSProp,14,train_loss,0.07763
+RMSProp,15,train_loss,0.07348
+RMSProp,16,train_loss,0.06823
+RMSProp,17,train_loss,0.06476
+RMSProp,18,train_loss,0.0606
+RMSProp,19,train_loss,0.05747
+RMSProp,20,train_loss,0.05406
+RMSProp,1,val_loss,0.72675
+RMSProp,2,val_loss,0.38828
+RMSProp,3,val_loss,0.30094
+RMSProp,4,val_loss,0.26899
+RMSProp,5,val_loss,0.25672
+RMSProp,6,val_loss,0.25152
+RMSProp,7,val_loss,0.2485
+RMSProp,8,val_loss,0.25197
+RMSProp,9,val_loss,0.25212
+RMSProp,10,val_loss,0.25891
+RMSProp,11,val_loss,0.26119
+RMSProp,12,val_loss,0.26561
+RMSProp,13,val_loss,0.27405
+RMSProp,14,val_loss,0.278
+RMSProp,15,val_loss,0.28408
+RMSProp,16,val_loss,0.29166
+RMSProp,17,val_loss,0.29718
+RMSProp,18,val_loss,0.30778
+RMSProp,19,val_loss,0.31249
+RMSProp,20,val_loss,0.32205
+RMSProp,1,val_acc,0.91064
+RMSProp,2,val_acc,0.91992
+RMSProp,3,val_acc,0.92578
+RMSProp,4,val_acc,0.92676
+RMSProp,5,val_acc,0.92822
+RMSProp,6,val_acc,0.92822
+RMSProp,7,val_acc,0.92969
+RMSProp,8,val_acc,0.9248
+RMSProp,9,val_acc,0.92578
+RMSProp,10,val_acc,0.92578
+RMSProp,11,val_acc,0.92236
+RMSProp,12,val_acc,0.92285
+RMSProp,13,val_acc,0.92041
+RMSProp,14,val_acc,0.92139
+RMSProp,15,val_acc,0.92041
+RMSProp,16,val_acc,0.91895
+RMSProp,17,val_acc,0.91748
+RMSProp,18,val_acc,0.91699
+RMSProp,19,val_acc,0.91357
+RMSProp,20,val_acc,0.91357
+Adam,1,train_loss,0.63259
+Adam,2,train_loss,0.30751
+Adam,3,train_loss,0.21491
+Adam,4,train_loss,0.16767
+Adam,5,train_loss,0.13699
+Adam,6,train_loss,0.11346
+Adam,7,train_loss,0.09511
+Adam,8,train_loss,0.08075
+Adam,9,train_loss,0.06862
+Adam,10,train_loss,0.05955
+Adam,11,train_loss,0.05138
+Adam,12,train_loss,0.04411
+Adam,13,train_loss,0.03887
+Adam,14,train_loss,0.03381
+Adam,15,train_loss,0.03014
+Adam,16,train_loss,0.02657
+Adam,17,train_loss,0.0239
+Adam,18,train_loss,0.02137
+Adam,19,train_loss,0.0193
+Adam,20,train_loss,0.01744
+Adam,1,val_loss,0.66854
+Adam,2,val_loss,0.37162
+Adam,3,val_loss,0.30248
+Adam,4,val_loss,0.27613
+Adam,5,val_loss,0.26506
+Adam,6,val_loss,0.26234
+Adam,7,val_loss,0.26228
+Adam,8,val_loss,0.26641
+Adam,9,val_loss,0.26878
+Adam,10,val_loss,0.27741
+Adam,11,val_loss,0.28279
+Adam,12,val_loss,0.28676
+Adam,13,val_loss,0.29473
+Adam,14,val_loss,0.30211
+Adam,15,val_loss,0.30797
+Adam,16,val_loss,0.3158
+Adam,17,val_loss,0.32261
+Adam,18,val_loss,0.33191
+Adam,19,val_loss,0.33923
+Adam,20,val_loss,0.34639
+Adam,1,val_acc,0.91406
+Adam,2,val_acc,0.92236
+Adam,3,val_acc,0.92432
+Adam,4,val_acc,0.92578
+Adam,5,val_acc,0.92578
+Adam,6,val_acc,0.92285
+Adam,7,val_acc,0.92041
+Adam,8,val_acc,0.91895
+Adam,9,val_acc,0.91895
+Adam,10,val_acc,0.91553
+Adam,11,val_acc,0.91602
+Adam,12,val_acc,0.91455
+Adam,13,val_acc,0.91211
+Adam,14,val_acc,0.90967
+Adam,15,val_acc,0.90967
+Adam,16,val_acc,0.90771
+Adam,17,val_acc,0.90723
+Adam,18,val_acc,0.90527
+Adam,19,val_acc,0.90479
+Adam,20,val_acc,0.90576
