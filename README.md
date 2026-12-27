@@ -6,17 +6,17 @@ Mini project for UCS551 (Conversational AI: Accelerated Data Science), Thapar In
 
 **Krish Chawla · Ishaan Jain · Kushagar Pathania** — Thapar Institute of Engineering and Technology
 
-[**Launch the live Vercel website**](https://punjabinews-ai-website.vercel.app) · [**Final academic report**](report/final_report.pdf) · [**Improvement report**](report/improvement_report.pdf) · [**Submission guide**](SUBMISSION_GUIDE.md)
+[**Launch the live Vercel website**](https://punjabinews-ai-website.vercel.app) · [**Watch the demo and reel**](https://krish07chawla.github.io/PunjabiNews-AI/) · [**Final academic report**](report/final_report.pdf) · [**Improvement report**](report/improvement_report.pdf) · [**Submission guide**](SUBMISSION_GUIDE.md)
 
 ## Watch the project
 
 | Website walkthrough | Use-case reel |
 | :--: | :--: |
-| [![Actual website captures — demo](media/demo-poster.jpg)](https://github.com/Krish07chawla/PunjabiNews-AI/blob/main/media/website-demo.mp4) | [<img src="media/reel-poster.jpg" width="180" alt="Use-case reel">](https://github.com/Krish07chawla/PunjabiNews-AI/blob/main/media/use-case-reel.mp4) |
-| [Open demo MP4](media/website-demo.mp4) | [Open reel MP4](media/use-case-reel.mp4) |
+| [![Actual website captures — demo](media/demo-poster.jpg)](https://krish07chawla.github.io/PunjabiNews-AI/#demo) | [<img src="media/reel-poster.jpg" width="180" alt="Use-case reel">](https://krish07chawla.github.io/PunjabiNews-AI/#reel) |
+| [Play walkthrough](https://krish07chawla.github.io/PunjabiNews-AI/#demo) | [Play reel](https://krish07chawla.github.io/PunjabiNews-AI/#reel) |
 | [Direct video file](https://raw.githubusercontent.com/Krish07chawla/PunjabiNews-AI/main/media/website-demo.mp4) | [Direct video file](https://raw.githubusercontent.com/Krish07chawla/PunjabiNews-AI/main/media/use-case-reel.mp4) |
 
-The walkthrough is assembled from genuine captures of the updated Vercel site. Both videos are included in the repository. If GitHub opens an MP4 as a download, use the direct file or play it locally.
+The walkthrough is assembled from genuine captures of the updated Vercel site. Both original repository video files are preserved. The GitHub Pages playback companion includes a web-optimized copy of the reel for faster streaming.
 
 ## Try the classifier
 
@@ -104,6 +104,8 @@ models/        dnn_best.npz, dnn_adam.npz, dnn_multilabel.npz, traditional_model
 results/       graphs/, comparison_tables/, BERT predictions and training log
 baseline_v1/   files of version 1 that the comparison needs
 webapp/        the website (static files) and its tests
+media/         original reel, actual website walkthrough and posters
+docs/          hosted GitHub Pages playback companion
 report/        final_report.pdf, improvement_report.pdf
 ```
 
