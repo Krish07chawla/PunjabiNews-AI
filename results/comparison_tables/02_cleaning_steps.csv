@@ -1,0 +1,5 @@
+Step,Articles
+Raw articles,2672
+After removing empty text,2670
+After removing exact duplicates,2669
+After removing near duplicates,2655

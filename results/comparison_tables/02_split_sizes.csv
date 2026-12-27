@@ -1,0 +1,5 @@
+split,Business,Entertainment,Sports,Politics,All
+train,456,478,462,462,1858
+val,98,102,99,99,398
+test,98,103,99,99,399
+All,652,683,660,660,2655

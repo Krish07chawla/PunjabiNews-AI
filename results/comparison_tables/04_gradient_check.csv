@@ -1,0 +1,9 @@
+Activation,Output + loss,Relative error,Correct?
+sigmoid,softmax + CCE,2.885540652432704e-10,yes
+sigmoid,sigmoid + BCE,2.3871079048765213e-10,yes
+tanh,softmax + CCE,2.4150477085411025e-10,yes
+tanh,sigmoid + BCE,8.880460220673109e-11,yes
+relu,softmax + CCE,1.373238958892818e-10,yes
+relu,sigmoid + BCE,1.1022099116574407e-10,yes
+leaky_relu,softmax + CCE,2.9879891235431634e-10,yes
+leaky_relu,sigmoid + BCE,1.9321054394005412e-10,yes

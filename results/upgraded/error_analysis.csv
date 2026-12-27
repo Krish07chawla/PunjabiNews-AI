@@ -1,0 +1,25 @@
+model,id,actual,predicted,source,format,actual_name,predicted_name,likely_reason
+Scratch DNN,ai4-11b6dd8ae0fa33461d44,1,2,AI4Bharat,article,Entertainment,Sports,World Cup story is apparently sports; inherited Entertainment label looks doubtful.
+Scratch DNN,ai4-11fc627ff2627dceb6bb,0,3,AI4Bharat,article,Business,Politics,"Drug seizure appears to be crime, not Business; unsupported class or label noise."
+Scratch DNN,ai4-135e47c19ef85dbf8ec1,2,4,AI4Bharat,article,Sports,Education,"Requires review; possible overlap of topics, label noise or unfamiliar vocabulary."
+Scratch DNN,ai4-1a05647463c8c54e39ba,0,3,AI4Bharat,article,Business,Politics,"Requires review; possible overlap of topics, label noise or unfamiliar vocabulary."
+Scratch DNN,ai4-28923d6feab60a47de52,1,2,AI4Bharat,article,Entertainment,Sports,"Requires review; possible overlap of topics, label noise or unfamiliar vocabulary."
+Scratch DNN,ai4-2e144559d4bbc9566b12,2,1,AI4Bharat,article,Sports,Entertainment,Traffic violations do not fit Sports; source label appears doubtful.
+Scratch DNN,ai4-3c458a406001cdd7b972,2,4,AI4Bharat,article,Sports,Education,"Requires review; possible overlap of topics, label noise or unfamiliar vocabulary."
+Scratch DNN,ai4-3d8c14f05c6fd691e804,0,1,AI4Bharat,article,Business,Entertainment,"Requires review; possible overlap of topics, label noise or unfamiliar vocabulary."
+Scratch DNN,ai4-571350c9d429e14105fe,3,0,AI4Bharat,article,Politics,Business,Political disagreement involving finance minister; economic vocabulary overlaps Business.
+Scratch DNN,ai4-5fd7d889243e91a4e382,3,0,AI4Bharat,article,Politics,Business,Tax department and elected officials; financial and political terms overlap.
+Scratch DNN,ai4-6502c698765c09d0b1a7,3,0,AI4Bharat,article,Politics,Business,"Requires review; possible overlap of topics, label noise or unfamiliar vocabulary."
+Scratch DNN,ai4-7c0f29c9fc9f9868691a,1,3,AI4Bharat,article,Entertainment,Politics,Actor joining political party; Entertainment and Politics both plausible.
+Scratch DNN,ai4-b75a7f3b565a272326d9,1,3,AI4Bharat,article,Entertainment,Politics,"Requires review; possible overlap of topics, label noise or unfamiliar vocabulary."
+Scratch DNN,ai4-b991b6b5193111f676e3,1,3,AI4Bharat,article,Entertainment,Politics,Actor entering politics; cross-topic subject.
+Scratch DNN,ai4-ddc5dee5591940d2f8d5,3,0,AI4Bharat,article,Politics,Business,"Requires review; possible overlap of topics, label noise or unfamiliar vocabulary."
+Scratch DNN,ai4-de817b4eaa49fd9bf091,0,3,AI4Bharat,article,Business,Politics,"Requires review; possible overlap of topics, label noise or unfamiliar vocabulary."
+Scratch DNN,ai4-f3011b833af51591c318,2,5,AI4Bharat,article,Sports,Health,"Traditional performers and acrobatics, not modern sporting competition; source label ambiguous."
+Scratch DNN,ai4-fbfd10d3109476cf81b8,0,1,AI4Bharat,article,Business,Entertainment,"Requires review; possible overlap of topics, label noise or unfamiliar vocabulary."
+Scratch DNN,l3-1166d8a43fee59238121,5,0,L3Cube,headline,Health,Business,Public-health goal involving government policy; topic overlap and short health terminology.
+Scratch DNN,l3-4250690fe47a2f87ff6c,5,2,L3Cube,headline,Health,Sports,"Requires review; possible overlap of topics, label noise or unfamiliar vocabulary."
+Scratch DNN,l3-501d62ab60f6e9f871fb,2,4,L3Cube,article,Sports,Education,"Requires review; possible overlap of topics, label noise or unfamiliar vocabulary."
+Scratch DNN,l3-8449930bd76bc9354fec,4,2,L3Cube,headline,Education,Sports,School sports medals; Education and Sports overlap.
+Scratch DNN,l3-dce3274c137d5dffffe8,5,1,L3Cube,headline,Health,Entertainment,"Requires review; possible overlap of topics, label noise or unfamiliar vocabulary."
+Scratch DNN,l3-f050781038d74d83c0fe,2,1,L3Cube,article,Sports,Entertainment,"Requires review; possible overlap of topics, label noise or unfamiliar vocabulary."

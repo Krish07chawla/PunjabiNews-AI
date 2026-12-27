@@ -1,0 +1,7 @@
+Model,Settings tried,Best settings,CV macro F1,Val accuracy,Val macro F1,Search time (s)
+KNN,20,"{'n_neighbors': 15, 'weights': 'uniform', 'k': 2000}",0.9664,0.9799,0.98,10.9547
+Decision Tree,24,"{'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 5, 'k': 2000}",0.8903,0.8894,0.8893,21.5909
+Random Forest,16,"{'max_depth': None, 'min_samples_leaf': 2, 'n_estimators': 100, 'k': 'all'}",0.9694,0.9673,0.9674,62.1685
+Naive Bayes,8,"{'alpha': 0.01, 'k': 2000}",0.9716,0.9799,0.9799,3.4402
+Logistic Regression,8,"{'C': 10, 'k': 2000}",0.9748,0.9849,0.985,6.3066
+Linear SVM,8,"{'C': 10, 'k': 'all'}",0.9764,0.9849,0.9849,4.2809

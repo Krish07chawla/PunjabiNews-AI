@@ -1,0 +1,16 @@
+Features,Reduction,Dimensions,Classifier,Val macro F1
+Bag of Words,None,10000,Naive Bayes,0.9824
+Bag of Words,None,10000,Logistic Regression,0.9776
+Bag of Words,Chi-square (2000),2000,Naive Bayes,0.9824
+Bag of Words,Chi-square (2000),2000,Logistic Regression,0.9725
+Bag of Words,Truncated SVD (200),200,Logistic Regression,0.9776
+TF-IDF (words),None,10000,Naive Bayes,0.9824
+TF-IDF (words),None,10000,Logistic Regression,0.9825
+TF-IDF (words),Chi-square (2000),2000,Naive Bayes,0.975
+TF-IDF (words),Chi-square (2000),2000,Logistic Regression,0.985
+TF-IDF (words),Truncated SVD (200),200,Logistic Regression,0.9826
+TF-IDF (characters),None,20000,Naive Bayes,0.9825
+TF-IDF (characters),None,20000,Logistic Regression,0.9824
+TF-IDF (characters),Chi-square (2000),2000,Naive Bayes,0.9674
+TF-IDF (characters),Chi-square (2000),2000,Logistic Regression,0.985
+TF-IDF (characters),Truncated SVD (200),200,Logistic Regression,0.9824

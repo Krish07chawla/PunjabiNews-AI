@@ -1,0 +1,31 @@
+{
+  "KNN": {
+    "clf__n_neighbors": 15,
+    "clf__weights": "uniform",
+    "select__k": 2000
+  },
+  "Decision Tree": {
+    "clf__criterion": "entropy",
+    "clf__max_depth": null,
+    "clf__min_samples_leaf": 5,
+    "select__k": 2000
+  },
+  "Random Forest": {
+    "clf__max_depth": null,
+    "clf__min_samples_leaf": 2,
+    "clf__n_estimators": 100,
+    "select__k": "all"
+  },
+  "Naive Bayes": {
+    "clf__alpha": 0.01,
+    "select__k": 2000
+  },
+  "Logistic Regression": {
+    "clf__C": 10,
+    "select__k": 2000
+  },
+  "Linear SVM": {
+    "clf__C": 10,
+    "select__k": "all"
+  }
+}

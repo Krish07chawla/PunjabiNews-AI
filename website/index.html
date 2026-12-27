@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Classify Punjabi headlines and articles with eight trained machine learning models. A UCS551 regional language NLP research project.">
+<title>PunjabiNews AI | Punjabi news intelligence</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+ <div class="container header">
+  <a href="#" class="brand" aria-label="PunjabiNews AI Home"><span class="brandmark">ਪ</span><span>PunjabiNews<span class="green"> AI</span><small>REGIONAL LANGUAGE INTELLIGENCE</small></span></a>
+  <nav aria-label="Main navigation"><button data-tab="classifier" class="nav active">Classifier</button><button data-tab="research" class="nav">Research</button><a href="watch.html">Videos</a><a href="#about">About</a></nav>
+ </div>
+</header>
+<main class="container">
+ <section class="intro"><p class="eyebrow"><span class="dot"></span> UCS551 · CONVERSATIONAL AI</p><h1>Understand news.<br><span>In Punjabi.</span></h1><p class="lead">Paste a Gurmukhi news article or headline. Detect multiple topics in one story, or compare seven single-label machine learning models.</p>
+  <div class="statline"><span><b id="record-count">5,304</b> unique records</span><span><b>6</b> categories</span><span><b>8</b> trained models</span><span><b>Private</b> browser inference</span></div>
+ </section>
+ <section id="classifier" class="tab">
+  <div class="workbench">
+   <div class="panel editor">
+    <div class="panelhead"><div><h2>Analyse Punjabi text</h2><p>Enter a headline or the full article.</p></div><span class="label">Gurmukhi · ਗੁਰਮੁਖੀ</span></div>
+    <label for="article">News text</label><textarea id="article" lang="pa" placeholder="ਇੱਥੇ ਪੰਜਾਬੀ ਖ਼ਬਰ ਲਿਖੋ ਜਾਂ ਪੇਸਟ ਕਰੋ…" maxlength="25000"></textarea>
+    <div class="under"><span id="words">0 words</span><button id="clear" class="textbutton">Clear</button></div>
+    <div class="examples"><span>Try a sample:</span><div id="example-buttons"></div></div>
+    <fieldset class="mode-field"><legend>Classification mode</legend><div class="mode-switch"><label><input type="radio" name="mode" value="multi" checked><span><strong>Multi-label</strong><small>One or more topics</small></span></label><label><input type="radio" name="mode" value="single"><span><strong>Single-label</strong><small>Compare seven models</small></span></label></div></fieldset>
+    <div class="controls"><div id="model-wrapper" hidden><label for="model">Classification model</label><select id="model"><option>Logistic Regression</option><option>Scratch DNN</option><option>Linear SVM</option><option>Naive Bayes</option><option>KNN</option><option>Decision Tree</option><option>Random Forest</option><option value="all">Compare all models</option></select></div><button id="analyse" class="primary">Classify text</button></div>
+    <p id="mode-note" class="mode-note">Experimental multi-label neural network · independent topic scores.</p><p class="privacy">Text stays on your device. No account or API key needed for inference.</p>
+   </div>
+   <div class="panel result" aria-live="polite">
+    <div class="panelhead"><div><h2>Prediction</h2><p>Model output and category scores</p></div></div>
+    <div id="result"><div class="empty"><span class="empty-icon">ਪ</span><h3>Ready when you are</h3><p>Enter Punjabi news and select Classify text.</p></div></div>
+   </div>
+  </div>
+  <div class="sectionheading"><h2>Supported categories</h2><p>Six topical classes learned from the two research corpora.</p></div><div id="categories" class="categorygrid"></div>
+ </section>
+ <section id="research" class="tab" hidden>
+  <div class="sectionheading"><h2>Research dashboard</h2><p>Actual held-out results from the upgraded pipeline. No simulated metrics.</p></div>
+  <div id="research-load" class="panel">Loading results…</div><div id="multi-research" class="panel multi-research"></div>
+ </section>
+ <section id="about" class="about"><div><p class="eyebrow">PROJECT METHOD</p><h2>Built to compare how models learn.</h2><p>Punjabi text is normalized, tokenized and represented with TF-IDF and chi-square feature selection. Six traditional classifiers and one scratch neural network are evaluated for single-label classification. A separate sigmoid-output NumPy network is trained for multi-label classification.</p></div><div><h3>Data provenance</h3><p><a href="https://github.com/ai4bharat/indicnlp_corpus" target="_blank" rel="noopener">AI4Bharat IndicNLP</a> + <a href="https://github.com/l3cube-pune/indic-nlp" target="_blank" rel="noopener">L3Cube-IndicNews</a>. CC BY-NC-SA 4.0; academic, non-commercial research. Education and Health are included; Agriculture lacked a verified label.</p><h3>Limitations</h3><p>Models classify topics, not truth or reliability. Short, out-of-domain and mixed-language text may be uncertain. Scores are not calibrated probabilities. Multi-label results are experimental: training includes weak source labels and constructed pairs, and evaluation uses a small AI-reviewed headline set. Punjabi-BERT is not deployed.</p></div></section>
+</main>
+<footer><div class="container"><span>PunjabiNews AI · UCS551 Mini Project</span><span>Regional NLP · Research use only</span></div></footer>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,2 @@
+PASS: 33 Python/JS parity cases; max error 8.811154844634572e-8 ; actual mixed and single-topic examples, 0 and 6 threshold cases, invalid input, existing single-label regression.
+Screenshot: Politics 95.9%, Entertainment 31.9%

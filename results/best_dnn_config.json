@@ -1,0 +1,14 @@
+{
+  "n_layers": 1,
+  "neurons": 32,
+  "lr": 0.01,
+  "batch_size": 16,
+  "activation": "relu",
+  "init": "xavier",
+  "optimizer": "Adam",
+  "dropout": 0.4,
+  "l2": 0.0001,
+  "best_epoch": 5,
+  "val_macro_f1": 0.9924702434210992,
+  "val_loss": 0.04634437710046768
+}

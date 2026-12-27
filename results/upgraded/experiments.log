@@ -1,0 +1,36 @@
+Sweep activation sigmoid 0.9752
+Sweep activation tanh 0.9747
+Sweep activation relu 0.9736
+Sweep activation leaky_relu 0.9736
+Sweep init random 0.9765
+Sweep init xavier 0.9736
+Sweep init he 0.9736
+Sweep lr 0.1 0.9403
+Sweep lr 0.01 0.9615
+Sweep lr 0.001 0.9736
+Sweep lr 0.0001 0.9429
+Sweep batch_size 16 0.9657
+Sweep batch_size 32 0.9711
+Sweep batch_size 64 0.9736
+Sweep batch_size 128 0.9736
+Sweep depth 1 0.9736
+Sweep depth 2 0.9624
+Sweep depth 3 0.9651
+Sweep depth 4 0.9606
+Sweep neurons 16 0.9743
+Sweep neurons 32 0.9736
+Sweep neurons 64 0.9705
+Sweep neurons 128 0.9699
+Sweep epochs 10 0.9736
+Sweep epochs 20 0.9685
+Sweep epochs 30 0.9672
+Sweep beta 0.8 0.9742
+Sweep beta 0.9 0.9668
+Sweep beta 0.99 0.9618
+Regularization None 0.13456307351589203
+Regularization L1 0.13401061296463013
+Regularization L2 0.11596117168664932
+Regularization Dropout 0.14486724138259888
+Regularization Early stopping 0.08382811397314072
+Regularization Combined 0.08076251298189163
+DONE

@@ -1,0 +1,9 @@
+              model   n  accuracy  macro_f1
+                KNN 293  0.802048  0.829287
+      Decision Tree 293  0.563140  0.591717
+      Random Forest 293  0.726962  0.751019
+        Naive Bayes 293  0.860068  0.873393
+Logistic Regression 293  0.839590  0.849337
+         Linear SVM 293  0.836177  0.851632
+        Scratch DNN 293  0.836177  0.853028
+Audit: {'plausible': 32, 'ambiguous': 3, 'questionable': 1} errors: 24
